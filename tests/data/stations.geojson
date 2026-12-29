@@ -1,0 +1,19 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.87,
+     22.72
+    ]
+   },
+   "properties": {
+    "id": "node/6",
+    "name": "Central Station"
+   }
+  }
+ ]
+}

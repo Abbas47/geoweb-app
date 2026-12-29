@@ -1,0 +1,113 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        75.8,
+        22.7
+       ],
+       [
+        75.81,
+        22.7
+       ],
+       [
+        75.81,
+        22.71
+       ],
+       [
+        75.8,
+        22.71
+       ],
+       [
+        75.8,
+        22.7
+       ]
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "way/7",
+    "name": "Square Lake"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        75.9,
+        22.65
+       ],
+       [
+        75.91000000000001,
+        22.65
+       ],
+       [
+        75.91000000000001,
+        22.66
+       ],
+       [
+        75.9,
+        22.66
+       ],
+       [
+        75.9,
+        22.65
+       ]
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "way/20",
+    "name": "Twin Lake"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        75.93,
+        22.65
+       ],
+       [
+        75.94000000000001,
+        22.65
+       ],
+       [
+        75.94000000000001,
+        22.66
+       ],
+       [
+        75.93,
+        22.66
+       ],
+       [
+        75.93,
+        22.65
+       ]
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "way/21",
+    "name": "Twin Lake"
+   }
+  }
+ ]
+}

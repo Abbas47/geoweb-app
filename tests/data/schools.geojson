@@ -1,0 +1,33 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.86,
+     22.73
+    ]
+   },
+   "properties": {
+    "id": "node/4",
+    "name": "First School"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.78,
+     22.64
+    ]
+   },
+   "properties": {
+    "id": "node/5",
+    "name": "Far School"
+   }
+  }
+ ]
+}
