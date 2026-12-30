@@ -90,6 +90,6 @@ python3 scripts/fetch_osm.py --from osm-raw.json --out data
 
 ## Development
 
-`npm test` runs the tests, `npm run build` makes the production version. Prepared with AI assistance.
+`npm test` runs the tests, `npm run build` makes the production version.
 The language model part is tested with a stand-in server, not yet with a real model.
 Background map: [OpenFreeMap](https://openfreemap.org).
